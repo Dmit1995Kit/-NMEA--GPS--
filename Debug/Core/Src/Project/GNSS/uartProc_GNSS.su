@@ -1,0 +1,4 @@
+../Core/Src/Project/GNSS/uartProc_GNSS.c:72:6:uart_GNSS_init	8	static
+../Core/Src/Project/GNSS/uartProc_GNSS.c:86:6:uart_Handler_GNSS	128	static
+../Core/Src/Project/GNSS/uartProc_GNSS.c:227:10:dpi_getGPS_buffer	16	static
+../Core/Src/Project/GNSS/uartProc_GNSS.c:233:6:uart_startRecieving_GNSS	8	static

@@ -1,0 +1,2 @@
+../Core/Src/Project/GNSS/NMEA.c:20:5:decodeGGA	24
+../Core/Src/Project/GNSS/NMEA.c:246:5:decodeRMC	15

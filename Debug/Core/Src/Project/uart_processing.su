@@ -1,0 +1,5 @@
+../Core/Src/Project/uart_processing.c:71:6:fillBuff_com9	24	static
+../Core/Src/Project/uart_processing.c:103:6:uart_Handler	32	static
+../Core/Src/Project/uart_processing.c:155:6:HAL_UART_RxHalfCpltCallback	16	static
+../Core/Src/Project/uart_processing.c:163:6:HAL_UART_RxCpltCallback	16	static
+../Core/Src/Project/uart_processing.c:172:6:HAL_UART_ErrorCallback	16	static
